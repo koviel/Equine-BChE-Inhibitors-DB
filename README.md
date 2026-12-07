@@ -18,10 +18,9 @@ This repository contains a curated, standardized, and deduplicated database of s
 * **Median $\text{IC}_{50}$:** 3,240.0 nM (IQR: 524.2 – 13,900.0 nM)
 
 ### Data Curation Pipeline
-1. **Target & Assay Filtering:** Extracted records strictly associated with *Equus caballus* BChE (`CHEMBL5763`) and quantitative $\text{IC}_{50}$ endpoints.
+1. **Target & Assay Filtering:** Extracted records strictly associated with *Equus caballus* BChE (`CHEMBL5763`) and quantitative IC50 endpoints.
 2. **Standardization:** Retained exact measurements (`=`) in nanomolar (`nM`) units; removed missing (`NaN`), non-numeric, and censored (`>`, `>=`) values.
-3. **Deduplication:** Grouped records by canonical `SMILES` strings and calculated median $\text{IC}_{50}$ values to eliminate inter-laboratory outliers, followed by $\text{pIC}_{50}$ calculation ($\text{pIC}_{50} = 9 - \log_{10}(\text{IC}_{50})$).
-
+3. **Deduplication:** Grouped records by canonical `SMILES` strings and calculated median IC50 values to eliminate inter-laboratory outliers, followed by pIC50 calculation p
 ### Repository Structure
 * `BChE_Equus_caballus_clean_DB.csv` — Final cleaned and deduplicated dataset.
 * `preprocessing.ipynb` — Jupyter Notebook containing the Python (`pandas`, `numpy`) data curation script.
@@ -36,7 +35,7 @@ This repository contains a curated, standardized, and deduplicated database of s
 ### Основные характеристики датасета
 * **Файл данных:** `BChE_Equus_caballus_clean_DB.csv` (разделитель — точка с запятой `;`)
 * **Количество уникальных соединений:** 4 813 (отобрано из 7 132 первичных записей ChEMBL)
-* **Показатель активности:** концентрация полумаксимального ингибирования ($\text{IC}_{50}$, нМ) и логарифмический показатель $\text{pIC}_{50}$
+* **Показатель активности:** концентрация полумаксимального ингибирования IC50, нМ) и логарифмический показатель pIC50
 * **Полный диапазон $\text{IC}_{50}$:** от 0,0210 нМ до 3 300 000,0 нМ (97,5% выборки имеют $\text{IC}_{50} \le 100\ \text{мкМ}$)
 * **Медианное значение $\text{IC}_{50}$:** 3 240,0 нМ (межквартильный размах Q1–Q3: 524,2 – 13 900,0 нМ)
 
