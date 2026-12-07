@@ -13,7 +13,7 @@ This repository contains a curated, standardized, and deduplicated database of s
 ### Dataset Summary
 * **File:** `BChE_Equus_caballus_clean_DB.csv` (semicolon-separated `;`)
 * **Total unique compounds:** 4,813 (curated from 7,132 raw ChEMBL records)
-* **Activity metric:** Half-maximal inhibitory concentration ($\text{IC}_{50}$, nM) and $\text{pIC}_{50}$
+* **Activity metric:** Half-maximal inhibitory concentration 
 * **$\text{IC}_{50}$ range:** 0.0210 nM – 3,300,000.0 nM (97.5% of compounds have IC50 \le 100\ \mu\text{M}$)
 * **Median $\text{IC}_{50}$:** 3,240.0 nM (IQR: 524.2 – 13,900.0 nM)
 
@@ -42,7 +42,7 @@ This repository contains a curated, standardized, and deduplicated database of s
 ### Этапы предобработки данных
 1. **Фильтрация по мишени и типу активности:** из исходной выгрузки отобраны записи, относящиеся к целевому ферменту *Equus caballus* (`CHEMBL5763`) с количественными значениями $\text{IC}_{50}$.
 2. **Стандартизация:** оставлены только точные экспериментальные измерения (соотношение `'='`) в единой размерности (`nM`); исключены пропуски и нечисловые оценки.
-3. **Дедупликация:** выполнена группировка по уникальным каноническим структурам `SMILES` с расчетом медианного значения $\text{IC}_{50}$ и вычислением показателя $\text{pIC}_{50}$.
+3. **Дедупликация:** выполнена группировка по уникальным каноническим структурам `SMILES` с расчетом медианного значения IC50 и вычислением показателя pIC50.
 
 ### Состав репозитория
 * `BChE_Equus_caballus_clean_DB.csv` — итоговая верифицированная база данных.
