@@ -14,7 +14,7 @@ This repository contains a curated, standardized, and deduplicated database of s
 * **File:** `BChE_Equus_caballus_clean_DB.csv` (semicolon-separated `;`)
 * **Total unique compounds:** 4,813 (curated from 7,132 raw ChEMBL records)
 * **Activity metric:** Half-maximal inhibitory concentration 
-* **$\text{IC}_{50}$ range:** 0.0210 nM – 3,300,000.0 nM (97.5% of compounds have IC50 \le 100\ \mu\text{M}$)
+* **$\text{IC}_{50}$ range:** 0.0210 nM – 3,300,000.0 nM
 * **Median $\text{IC}_{50}$:** 3,240.0 nM (IQR: 524.2 – 13,900.0 nM)
 
 ### Data Curation Pipeline
